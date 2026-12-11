@@ -30,5 +30,8 @@
   "tests/test_herokuapp_withExpects.py::test_loginpage[chromium]",
   "tests/test_herokuapp_withExpects.py::test_upload[chromium]",
   "tests/test_login.py::test_example[chromium]",
+  "tests/test_otherusers.py::test_login_and_purchase[chromium-error_user-secret_sauce]",
+  "tests/test_otherusers.py::test_login_and_purchase[chromium-problem_user-secret_sauce]",
+  "tests/test_otherusers.py::test_login_and_purchase[chromium-visual_user-secret_sauce]",
   "tests/test_setup.py::test_playwright_setup[chromium]"
 ]

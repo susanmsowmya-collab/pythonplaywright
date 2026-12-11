@@ -2,5 +2,6 @@
   "tests/test_e2e_swag_labs.py::test_endtoend[chromium-problem_user-secret_sauce]": true,
   "tests/test_download.py::test_download[chromium]": true,
   "tests/test_herokuapp_withAsserts.py::test_file_upload[chromium]": true,
-  "tests/test_herokuapp_withExpects.py::test_upload[chromium]": true
+  "tests/test_herokuapp_withExpects.py::test_upload[chromium]": true,
+  "tests/test_otherusers.py::test_login_and_purchase[chromium-error_user-secret_sauce]": true
 }
